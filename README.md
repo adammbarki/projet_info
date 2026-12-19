@@ -25,7 +25,7 @@ On part d'une population initiale aléatoire `P_0` composée de `N` individus (s
 2. **Sélection (`C_k → S_k`)** : évaluation de chaque individu selon la fonction objectif (coût total des opérations à minimiser) et conservation des `N` individus retenus ; les autres sont éliminés.
 3. **Mutation (`S_k → P_{k+1}`)** : modification aléatoire éventuelle des individus selon une probabilité constante de mutation, afin de diversifier l'exploration de l'espace des solutions.
 
-### Détails de l'implémentation *(à compléter selon ton code)*
+### Détails de l'implémentation 
 
 - **Codage d'un individu** : `[décrire la représentation d'une solution dans projet_brin_adn_test.c]`
 - **Fonction d'évaluation** : coût total pondéré des opérations (`W_C`, `W_E`, `W_I`, `W_P`) pour passer de `C1` à `C2` (ou à son complémentaire)
